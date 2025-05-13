@@ -1,5 +1,6 @@
 package dev.viniduminsara.emeraldtoolsarmour;
 
+import dev.viniduminsara.emeraldtoolsarmour.item.ModItems;
 import net.fabricmc.api.ModInitializer;
 
 import org.slf4j.Logger;
@@ -11,8 +12,8 @@ public class EmeraldToolsArmour implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
-
-
 		LOGGER.info("Hello Fabric world!");
+
+		ModItems.registerModItems();
 	}
 }
